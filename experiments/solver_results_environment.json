@@ -1,0 +1,10 @@
+{
+  "python": "3.12.3",
+  "system": "Linux-6.17.0-1033-oem-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "scipy": "1.18.1",
+  "numpy": "2.5.4",
+  "threads": 1,
+  "time_limit_s": 120.0,
+  "timing": "One wall-clock run per direction, LP then MILP. Shared compile_s excludes model builds."
+}

@@ -1,0 +1,64 @@
+{
+  "network": "Lazega-Law-Firm",
+  "attribute_member": "Dataset/Lazega-Law-Firm_nodes.txt",
+  "attribute_file_sha256": "66c1599ccbaca159bb041d3df8a8f5c4cf1df23128ddbc29f96a2c8c1b92ec50",
+  "fields": [
+    "nodeStatus",
+    "nodeOffice",
+    "nodePractice",
+    "nodeLawSchool"
+  ],
+  "law_school_encoding": "1 Harvard/Yale, 2 UConn, 3 other",
+  "eligibility": "Exactly two people with the same four released categorical codes",
+  "topology_used_in_blocking": false,
+  "shared_attribute_file_across_layers": true,
+  "source_repository": "https://github.com/CoMuNeLab/Lazega-Law-Firm",
+  "groups_by_size": {
+    "1": 6,
+    "2": 6,
+    "3": 4,
+    "4": 4,
+    "5": 2,
+    "7": 1,
+    "8": 1
+  },
+  "people": 71,
+  "interchangeable_people": 12,
+  "pairs": 6,
+  "fixed_singleton_people": 6,
+  "fixed_people_in_oversize_groups": 53,
+  "fixed_people_total": 59,
+  "aligned_layer_ids": [
+    3,
+    1
+  ],
+  "states": 64,
+  "reference_alignment_mask": 0,
+  "reference_is_feasible": true,
+  "coverage_condition": "The released reference correspondence is in the feasible set by construction. A different true correspondence is covered only when all fixed identities are correct and each retained pair is either fixed or swapped within its own block.",
+  "reference_triangles": 4573,
+  "triangle_wise_interval": [
+    4161,
+    5708
+  ],
+  "grouped_interval": [
+    4564,
+    5221
+  ],
+  "exact_interval": [
+    4573,
+    5196
+  ],
+  "witness_masks": [
+    0,
+    63
+  ],
+  "threshold_percent": 5,
+  "threshold_triangles": 4802,
+  "alignments_at_or_above_threshold": 45,
+  "feasible_increase_at_least_threshold": true,
+  "increase_at_least_threshold_for_every_alignment": false,
+  "triangle_wise_upper_reaches_threshold": true,
+  "grouped_upper_reaches_threshold": true,
+  "all_masks_checked_by_independent_graph_recount": true
+}

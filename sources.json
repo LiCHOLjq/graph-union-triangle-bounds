@@ -1,0 +1,56 @@
+{
+  "CS-Aarhus": {
+    "repository": "https://github.com/CoMuNeLab/CS-Aarhus",
+    "commit": "30d7484429b14e443848ef9b97b9282b1158f177",
+    "url": "https://codeload.github.com/CoMuNeLab/CS-Aarhus/zip/30d7484429b14e443848ef9b97b9282b1158f177",
+    "original_archive_sha256": "327d32d3e464c8501d412bfb522615bf3db85d056802cfce8b17d2c302dba209",
+    "files": {
+      "Dataset/CS-Aarhus_layers.txt": "fc35f65fb9140c5e1d9dfefb9df18f9b5ec8e600e06583d041abb3cf5d2cccf7",
+      "Dataset/CS-Aarhus_multiplex.edges": "bb2875b2a40461717aabbcc0793be862c9afed176ad7d2b94c54133eca7f621c",
+      "Dataset/CS-Aarhus_nodes.txt": "f9610d3d94a876f25f7efa2afab68ba904351f3ddc2cbbe8d47b25ee7e21010c",
+      "LICENSE_dbcl-10.txt": "4ba29303b8f63348bd6488219ebf3c7684f5ce16cd2616f3935c94e3c5853380",
+      "LICENSE_odbl-10.txt": "d9685b90fa7d223f5cb0e7f57d00d5b63de69638c9de0340be2e7cf4dc6ecab3",
+      "README.md": "da92f267236f538a6cf1e9aa5d44a7cadc94fb78b8ec75fc904bdb257431510a"
+    }
+  },
+  "EU-Air-Transportation-Multiplex": {
+    "repository": "https://github.com/CoMuNeLab/EU-Air-Transportation-Multiplex",
+    "commit": "410035acd4e49e92dd02922cd8bc8513a5253ece",
+    "url": "https://codeload.github.com/CoMuNeLab/EU-Air-Transportation-Multiplex/zip/410035acd4e49e92dd02922cd8bc8513a5253ece",
+    "original_archive_sha256": "aa1c4aba53a805403375fa2b217c40626a141b4557476421448a20c738810e66",
+    "files": {
+      "Dataset/EUAirTransportation_layers.txt": "202e869fb9e960ce334969471d448df4b1fc0ecd91a3b90a44ada05cb64666c0",
+      "Dataset/EUAirTransportation_multiplex.edges": "781bc202cdce79cf196c9ec7c5b8379de0f2bcf94a25e525860cf8e022ec67ec",
+      "Dataset/EUAirTransportation_nodes.txt": "f520af035283a40b5ac191144a228b968d2fd9a9398737306dd0e23edd4aaa1d",
+      "README.md": "645866d12615c243f5ef3be85bedb6d7aacd620b28adbd42779c3e63d29c7882",
+      "fdl-1.3.txt": "4748f03ed2dbcc14cde6ebc30799899c403e356a7465dc30fcf2b80c45fc0059"
+    }
+  },
+  "Lazega-Law-Firm": {
+    "repository": "https://github.com/CoMuNeLab/Lazega-Law-Firm",
+    "commit": "9a89247cff2ee525a9a96b09b2ca287b53ec6975",
+    "url": "https://codeload.github.com/CoMuNeLab/Lazega-Law-Firm/zip/9a89247cff2ee525a9a96b09b2ca287b53ec6975",
+    "original_archive_sha256": "deeb2f6cfb63b088ffdb46f222046f5e5d85d6537e67163256153434d72f1362",
+    "files": {
+      "Dataset/Lazega-Law-Firm_layers.txt": "d73ef1589c0cbac71bbd0af6d0789bf67258a7ce40c8be3e6cb8b4277fdfa16e",
+      "Dataset/Lazega-Law-Firm_multiplex.edges": "7e51d00422d4d8765dfafbfa7b1cea70351197bc13cafe65a512f82630fc25f0",
+      "Dataset/Lazega-Law-Firm_nodes.txt": "66c1599ccbaca159bb041d3df8a8f5c4cf1df23128ddbc29f96a2c8c1b92ec50",
+      "LICENSE_dbcl-10.txt": "4ba29303b8f63348bd6488219ebf3c7684f5ce16cd2616f3935c94e3c5853380",
+      "LICENSE_odbl-10.txt": "d9685b90fa7d223f5cb0e7f57d00d5b63de69638c9de0340be2e7cf4dc6ecab3",
+      "README.md": "15d1a69eec74e88c88e92b630c77b4256e038a1fbdf6490fd1ffa0c4e27692b2"
+    }
+  },
+  "Vickers-Chan-7th-Graders": {
+    "repository": "https://github.com/CoMuNeLab/Vickers-Chan-7th-Graders",
+    "commit": "aae7049aef8a751445801e6bfff8bb5f073fd248",
+    "url": "https://codeload.github.com/CoMuNeLab/Vickers-Chan-7th-Graders/zip/aae7049aef8a751445801e6bfff8bb5f073fd248",
+    "original_archive_sha256": "e869b008eaf0e75cd54bed2883da2c113a1fa9d1e67bce2a42abfdafda4503ad",
+    "files": {
+      "Dataset/Vickers-Chan-7thGraders_layers.txt": "a31281d6c7a0758f31ffd78048f419cd019d162f0816d6781aeabdb96e22e43b",
+      "Dataset/Vickers-Chan-7thGraders_multiplex.edges": "2954ff63f813b47f092b168fa8a36549f96f80377884c6e0b0c5806b578df602",
+      "LICENSE_dbcl-10.txt": "4ba29303b8f63348bd6488219ebf3c7684f5ce16cd2616f3935c94e3c5853380",
+      "LICENSE_odbl-10.txt": "d9685b90fa7d223f5cb0e7f57d00d5b63de69638c9de0340be2e7cf4dc6ecab3",
+      "README.md": "78a66f705cf76ebbaf307eb4048fbf75bfd05ee3104bc58ac78bd16a88608fb6"
+    }
+  }
+}

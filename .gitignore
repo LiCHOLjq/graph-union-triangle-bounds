@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+artifact/data/inputs/
+artifact/data/inputs.json
+artifact/data/instances.jsonl
