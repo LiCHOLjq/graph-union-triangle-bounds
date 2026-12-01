@@ -16,7 +16,7 @@ RECORDS = FIGURES.parent / "artifact" / "recorded"
 NETWORKS = {
     "CS-Aarhus": "Aarhus",
     "Lazega-Law-Firm": "Lazega",
-    "Vickers-Chan-7th-Graders": "Vickers鈥揅han",
+    "Vickers-Chan-7th-Graders": "Vickers–Chan",
     "EU-Air-Transportation-Multiplex": "EU Air",
 }
 BLUE = "#176379"
